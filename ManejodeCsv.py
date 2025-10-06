@@ -19,7 +19,7 @@ def main():
     args = parser.parse_args()
 
     # Verifica la existencia del archivo 
-    csv_path = Path(args.csv) if args.csv else Path("Ev2ManejodeCsv\inventario.csv")
+    csv_path = Path(args.csv) if args.csv else Path("inventario.csv")
 
     print(f"\n Ruta actual: {Path.cwd()}")
     print(f" Buscando archivo: {csv_path.resolve()}")
